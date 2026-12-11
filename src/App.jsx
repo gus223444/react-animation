@@ -1,14 +1,23 @@
 import './App.css'
-import DrawIcons from './components/DrawIcons'
-import NameDraw from './components/NameDraw'
-import DayNight from './components/DayNight'
+import GsapBox from './components/GsapBox'
+import GsapScroll from './components/GsapScroll'
+import Typing from './components/Typing'
+import Typing2 from './components/Typing2'
+import FadeUp from './components/FadeUp'
+import Parallax from './components/Parallax'
+import TagRain from './components/TagRain'
+
 function App() {
 
   return (
     <div>
-      <DayNight />
-      <NameDraw />
-      <DrawIcons />
+      <TagRain />
+      <Parallax />
+      <GsapBox />
+      <FadeUp />
+      <Typing2 />
+      <Typing />
+      <GsapScroll />
     </div>
   )
 }
