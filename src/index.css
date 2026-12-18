@@ -1,12 +1,18 @@
 * {
   margin: 0;
-  padding: 0;
   box-sizing: border-box;
+}
+
+body {
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  background: #111;
+  color: #fff;
 }
 
 section {
   height: 100vh;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
